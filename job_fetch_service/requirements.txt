@@ -1,0 +1,6 @@
+lxml
+fastapi
+uvicorn
+requests
+beautifulsoup4
+feedparser
